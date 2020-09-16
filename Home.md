@@ -13,39 +13,22 @@ The Gollum event is the name of the event in GitHub that is fired whenever a pag
 1. Select Webhooks in the navigation panel to the left of the page.
 1. Select the Add webhook button on the top-right.
 1. Set the payload to the URL for your function app's function from the previous exercise. Remember that it looks similar to this:
+`https://<your-functionapp-name>.azurewebsites.net/api/HttpTrigger1?code=aUjXIpqdJ0ZHPQuB0SzFegxGJu0nAXmsQBnmkCpJ6RYxleRaoxJ8cQ==`
+1.Set the content type to application/json.
+1. In the section Which events would you like to trigger this webhook?, select the radio button labeled Let me select individual events.
+1. Select the Wiki checkbox. Make sure no other check boxes are selected.
+1. At the bottom of the page, ensure Active is checked and select Add webhook.
+1. Verify that your new webhook appears when the Webhooks page is displayed.
 
-text
-
-Copy
-https://<your-functionapp-name>.azurewebsites.net/api/HttpTrigger1?code=aUjXIpqdJ0ZHPQuB0SzFegxGJu0nAXmsQBnmkCpJ6RYxleRaoxJ8cQ==
-Set the content type to application/json.
-
-In the section Which events would you like to trigger this webhook?, select the radio button labeled Let me select individual events.
-
-Select the Wiki checkbox. Make sure no other check boxes are selected.
-
-At the bottom of the page, ensure Active is checked and select Add webhook.
-
-Verify that your new webhook appears when the Webhooks page is displayed.
-
-Test the webhook
-In the GitHub portal for your repository, click the Wiki tab.
-
-Select the page that you created earlier.
-
-Select Edit.
-
-In the text area of the page, enter the following text:
-
-text
-
-Copy
-Testing Webhook
-Select Save Page to save your update.
-
-Select the Settings tab.
-
-Click Webhooks in the navigation panel on the left.
+## Test the webhook
+1. In the GitHub portal for your repository, click the Wiki tab.
+1. Select the page that you created earlier.
+1. Select Edit.
+1. In the text area of the page, enter the following text:
+`Testing Webhook`
+1. Select Save Page to save your update.
+1. Select the Settings tab.
+1. Click Webhooks in the navigation panel on the left.
 
  Note
 
