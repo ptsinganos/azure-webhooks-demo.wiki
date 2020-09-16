@@ -30,9 +30,8 @@ The Gollum event is the name of the event in GitHub that is fired whenever a pag
 1. Select the Settings tab.
 1. Click Webhooks in the navigation panel on the left.
 
- Note
-
-The webhook will indicate that the message was not processed correctly; it will generate an HTTP 400 error. The webhook is providing a payload that your function app wasn't expecting, and doesn't include a name parameter. You will learn how to parse the payload for a Gollum event in the next unit.
+>  Note
+> The webhook will indicate that the message was not processed correctly; it will generate an HTTP 400 error. The webhook is providing a payload that your function app wasn't expecting, and doesn't include a name parameter. You will learn how to parse the payload for a Gollum event in the next unit.
 
 Select Edit next to your webhook.
 
